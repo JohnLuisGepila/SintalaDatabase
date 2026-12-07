@@ -1,0 +1,16 @@
+# ---- Secrets: never upload these ----
+# Real Supabase URL and secret key (the example copy IS uploaded)
+supabase.php
+.env
+.env.*
+
+# Personal notes with test account passwords
+AccountsTest.me
+
+# ---- Computer and editor clutter ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
